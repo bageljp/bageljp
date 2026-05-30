@@ -64,6 +64,7 @@
 </p>
 <p aline="left">
   <img src="https://images.credly.com/size/110x110/images/d96faaa1-8c14-4d2d-8927-46f33ccf4523/image.png" alt="Professional Cloud Architect" width="110">
+  <img src="https://images.credly.com/images/ba50c39e-03cf-4010-9c5b-07afbd81b51f/converted20250722-30-34a46e.png" alt="Microsoft Certified: Azure Solutions Architect Expert" width="110">
   <img src="https://images.credly.com/size/110x110/images/336eebfc-0ac3-4553-9a67-b402f491f185/azure-administrator-associate-600x600.png" alt="Microsoft Certified: Azure Administrator Associate" width="110">
   <img src="https://images.credly.com/size/110x110/images/706353b7-3a49-4e7b-80d6-ce80a597f580/cisco_ccnp_R_26S.png" alt="Cisco Certified Network Professional Routing and Switching (CCNP Routing and Switching)" width="110">
   <img src="https://images.credly.com/size/110x110/images/a31c0301-ff96-4cee-9435-0a4b40ce6e66/cisco_ccna_R_26S.png" alt="Cisco Certified Network Associate Routing and Switching (CCNA Routing and Switching)" width="110">
