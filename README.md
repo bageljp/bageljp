@@ -15,7 +15,7 @@
   [![GitHub Streak](https://streak-stats.demolab.com/?user=bageljp)](https://git.io/streak-stats)
 
 <p aline="left">
-  <img alt="github stats" height="150px" src="https://github-readme-stats-ten-kappa-85.vercel.app/api?username=bageljp&theme=onedark&show_icons=true" />>
+  <img alt="github stats" height="150px" src="https://github-readme-stats-ten-kappa-85.vercel.app/api?username=bageljp&theme=onedark&show_icons=true" />
   <img alt="Top Langs" height="150px" src="https://github-readme-stats-ten-kappa-85.vercel.app/api/top-langs/?username=bageljp&theme=onedark&layout=compact" />
 </p>
 
